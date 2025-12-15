@@ -1,0 +1,7 @@
+.form-card{max-width:520px; margin:24px auto}
+.form-card h2{margin-top:0}
+label{display:block; margin-bottom:8px; font-size:14px}
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], textarea{
+  width:100%; padding:10px; border-radius:8px; border:1px solid #e5e7eb; margin-top:6px; box-sizing:border-box
+}
+.radio-row{display:flex; gap:12px; margin:8px 0}
