@@ -1,5 +1,5 @@
 # 🛒 Multi-Vendor E-Commerce Platform  
-### Built for **Apexcify Technologys**
+### Built for **Code Alpha**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge" />
@@ -193,7 +193,7 @@ Admin analytics panel
 Docker & CI/CD deployment
 
 ## 👨‍💻 Author
-Developed for: Apexcify Technologys
+Developed for: CodeAlpha
 Role: Full-Stack Development
 
 ---
